@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arzu's Portfolio - Service Details">
+    <title>Service Details | Arzu's Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            text-align: center;
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .service-detail-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .service-detail-section:nth-child(even) {
+            background-color: var(--bg-alt);
+        }
+
+        .detail-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="index.html">Arzu's<span>Portfolio</span></a>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#services" class="nav-link active">Services</a>
+                <a href="index.html#skills" class="nav-link">Skills</a>
+                <a href="index.html#education" class="nav-link">Education</a>
+                <a href="index.html#portfolio" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav-links">
+            <a href="index.html#home" class="mobile-link">Home</a>
+            <a href="index.html#about" class="mobile-link">About</a>
+            <a href="index.html#services" class="mobile-link">Services</a>
+            <a href="index.html#skills" class="mobile-link">Skills</a>
+            <a href="index.html#education" class="mobile-link">Education</a>
+            <a href="index.html#portfolio" class="mobile-link">Portfolio</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="section-title">Service Details</h1>
+            <p class="section-description pt-3">A deep dive into the expertise and methodology behind the digital
+                solutions I engineer.</p>
+        </div>
+    </div>
+
+    <!-- Details -->
+    <section id="web" class="service-detail-section">
+        <div class="container text-center">
+            <div class="detail-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h2>Web Development Architecture</h2>
+            <p class="section-description mt-4" style="max-width: 800px;">
+                I do not just write code; I build robust architectures. My web development methodology involves creating
+                completely responsive, accessibility-first interfaces. Every div and script is highly optimized to pass
+                Lighthouse performance standards.
+            </p>
+        </div>
+    </section>
+
+    <section id="ui" class="service-detail-section">
+        <div class="container text-center">
+            <div class="detail-icon"><i class="fa-solid fa-pen-nib"></i></div>
+            <h2>UI/UX & Visual Design</h2>
+            <p class="section-description mt-4" style="max-width: 800px;">
+                Wireframes to prototypes, and prototypes to production. I meticulously craft design systems leveraging
+                typography, contrast, and layout principles. My focus is on reducing cognitive load making websites that
+                feel natural and highly aesthetic to the user.
+            </p>
+        </div>
+    </section>
+
+    <section id="dashboard" class="service-detail-section">
+        <div class="container text-center">
+            <div class="detail-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h2>Dashboard Systems</h2>
+            <p class="section-description mt-4" style="max-width: 800px;">
+                I specialize in displaying highly dense, raw data sets by converting them into readable visual
+                components such as graphs, gauges, and intelligent tables capable of handling thousands of rows fluidly
+                without lagging the browser.
+            </p>
+        </div>
+    </section>
+
+    <section id="mobile" class="service-detail-section">
+        <div class="container text-center">
+            <div class="detail-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h2>Mobile First Optimization</h2>
+            <p class="section-description mt-4" style="max-width: 800px;">
+                By adopting a mobile-first philosophy, I ensure the layout never breaks across any phone or tablet
+                resolution. Smooth transitions and touch-friendly targets ensure mobile users aren't treated as
+                secondary citizens regarding web experience.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <div class="logo">
+                    <a href="index.html">Arzu's<span>Portfolio</span></a>
+                </div>
+                <p>Focusing on creating premium web aesthetic and highly interactive frontend experiences.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://twitter.com/arzu" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://linkedin.com/in/arzu" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/arzu" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arzu's Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

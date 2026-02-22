@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arzu's Portfolio - Contact Information">
+    <title>Contact Us | Arzu's Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Custom Contact CSS -->
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            text-align: center;
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .contact-container {
+            display: flex;
+            gap: 4rem;
+            align-items: flex-start;
+        }
+
+        .contact-info-wrapper {
+            flex: 1;
+            padding: 3rem;
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: var(--box-shadow);
+            border: 1px solid var(--border-color);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+            gap: 1.5rem;
+        }
+
+        .info-icon {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(14, 165, 233, 0.1);
+            color: var(--primary-color);
+            border-radius: 12px;
+            font-size: 1.5rem;
+            border: 1px solid rgba(14, 165, 233, 0.2);
+        }
+
+        .info-details h4 {
+            margin-bottom: 0.25rem;
+            font-size: 1.1rem;
+        }
+
+        .info-details p {
+            color: var(--text-muted);
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .contact-form-wrapper {
+            flex: 1.5;
+            padding: 3rem;
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: var(--box-shadow);
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-color);
+            font-family: var(--font-main);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+        }
+
+        .form-control::placeholder {
+            color: var(--text-muted);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        @media (max-width: 992px) {
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .contact-info-wrapper,
+            .contact-form-wrapper {
+                width: 100%;
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="index.html">Arzu's<span>Portfolio</span></a>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#services" class="nav-link">Services</a>
+                <a href="index.html#skills" class="nav-link">Skills</a>
+                <a href="index.html#education" class="nav-link">Education</a>
+                <a href="index.html#portfolio" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav-links">
+            <a href="index.html#home" class="mobile-link">Home</a>
+            <a href="index.html#about" class="mobile-link">About</a>
+            <a href="index.html#services" class="mobile-link">Services</a>
+            <a href="index.html#skills" class="mobile-link">Skills</a>
+            <a href="index.html#education" class="mobile-link">Education</a>
+            <a href="index.html#portfolio" class="mobile-link">Portfolio</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="section-title">Contact Me</h1>
+            <p class="section-description pt-3">Reach out to discuss new web development projects or ui/ux
+                opportunities!</p>
+        </div>
+    </div>
+
+    <!-- Contact Form Section -->
+    <section class="section bg-alt" style="padding-top: 50px;">
+        <div class="container contact-container">
+
+            <!-- Contact Information Side -->
+            <div class="contact-info-wrapper">
+                <h3 style="margin-bottom: 2rem; font-size: 1.5rem;">Let's Get in Touch</h3>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-user"></i></div>
+                    <div class="info-details">
+                        <h4>Name</h4>
+                        <p>Arzu</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="info-details">
+                        <h4>Email</h4>
+                        <p>arzu.designer@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="info-details">
+                        <h4>Phone</h4>
+                        <p>+91 98765 01234</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="info-details">
+                        <h4>Location</h4>
+                        <p>Gujarat, India</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <h4 style="margin-bottom: 1rem;">Follow Me</h4>
+                    <div class="social-links" style="display: flex; gap: 1rem;">
+                        <a href="https://linkedin.com/in/arzu" target="_blank"
+                            style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 50%; color: var(--text-color); transition: var(--transition);"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/arzu" target="_blank"
+                            style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 50%; color: var(--text-color); transition: var(--transition);"><i
+                                class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form Side -->
+            <div class="contact-form-wrapper">
+                <h3 style="margin-bottom: 2rem; font-size: 1.5rem;">Send a Message</h3>
+                <form action="#" method="POST" id="contact-form">
+                    <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                        <div class="form-group" style="flex: 1; min-width: 200px;">
+                            <input type="text" class="form-control" name="name" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group" style="flex: 1; min-width: 200px;">
+                            <input type="email" class="form-control" name="email" placeholder="Your Email Address"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" class="form-control" name="subject" placeholder="Project Subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea class="form-control" name="message" placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message <i
+                            class="fa-solid fa-paper-plane" style="margin-left: 10px;"></i></button>
+
+                    <p style="text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">
+                        <i><i class="fa-solid fa-lock" style="margin-right: 5px;"></i> Your information lies safely with
+                            us.</i>
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <div class="logo">
+                    <a href="index.html">Arzu's<span>Portfolio</span></a>
+                </div>
+                <p>Focusing on creating premium web aesthetic and highly interactive frontend experiences.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://twitter.com/arzu" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://linkedin.com/in/arzu" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/arzu" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arzu's Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+    <script>
+        // Simple form placeholder logic
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Your message was successfully sent!');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
